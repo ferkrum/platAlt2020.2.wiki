@@ -10,6 +10,3 @@ Pesquisado por:
 
   * Ref2: Nome do projeto, URL do Projeto.
     * Descrição (breve):
-  
-
-Ref2:
