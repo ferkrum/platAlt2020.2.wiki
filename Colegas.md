@@ -4,7 +4,7 @@
 2. Anthony da Rosa de Oliveira
 3. Bruna Beatriz Ermel da Silva
 4. Guilherme Sant'Ana Brandão
-5. Henrique Souza de Lima
+5. Henrique Souza de Lima. [endereço itch.io](https://hique.itch.io/)
 6. Igor Gilberto Soares
 7. Lauro Castro Gonçalves
 8. Pedro Alessandro Nascimento Nardi
