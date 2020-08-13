@@ -1,13 +1,13 @@
 ## Colegas da turma platAlt2020.2:
 
-Ânderson Bendo Domingues
-Anthony da Rosa de Oliveira
-Bruna Beatriz Ermel da Silva
-Guilherme Sant'Ana Brandão
-Henrique Souza de Lima
-Igor Gilberto Soares
-Lauro Castro Gonçalves
-Pedro Alessandro Nascimento Nardi
+1. Ânderson Bendo Domingues
+1. Anthony da Rosa de Oliveira
+1. Bruna Beatriz Ermel da Silva
+1. Guilherme Sant'Ana Brandão
+1. Henrique Souza de Lima
+1. Igor Gilberto Soares
+1. Lauro Castro Gonçalves
+1. Pedro Alessandro Nascimento Nardi
 
 Exemplo:
 
