@@ -31,7 +31,7 @@ Pesquisado por:
  **Pesquisado por:**
 Anderson Bendo Domingues
 
- * **Ref1: **
+ * **Ref1:**
 
 **Into the Darkness**
 https://itp.nyu.edu/shows/winter2017/into-the-darkness/
