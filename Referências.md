@@ -34,10 +34,12 @@ Anderson Bendo Domingues
  * **Ref1:**
 
 **Into the Darkness**
+
 https://itp.nyu.edu/shows/winter2017/into-the-darkness/
 
  * **Descrição :**
 O jogador controlar uma nave espacial na tela com uma nave física no mundo real. A nave física apresenta um sensor de distância para detectar a altitude da nave espacial e mapeá-la no programa three.js.
+
 Video: https://vimeo.com/330273294
 
  * **Análise crítica :**
@@ -47,10 +49,12 @@ Video: https://vimeo.com/330273294
  * **Ref2:**
 
 **INSIDE THE MACHINE**
+
 https://itp.nyu.edu/shows/spring2016/wall/
 
  * **Descrição :**
  É uma instalação experimental interativa, As pessoas podem ver uma projeção do corpo em tempo real e usar as mãos para brincar com motores e luzes. ela é feita para aumentar a interação com construções físicas e animadas.
+
 Video: http://wangxinyao-design.com/inside-the-machine.html
 
  * **Análise crítica :**
