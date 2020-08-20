@@ -28,7 +28,7 @@ Pesquisado por:
     * Descrição (breve): Uma galáxia 3d interativa que tem como objetivo inspirar o usuário e mantê-lo “brincando” com a mesma, sendo ela projetada e mapeada em fog      
     * Análise crítica: O que você faria diferente? O que poderia ser feito para aprimorá-lo? Quais os pontos negativos e positivos do projeto? Quais são as "entradas"? E as saídas (como o jogo/ação reage aos estímulos do usuário)? Geralmente projetos que sejam semelhantes de alguma forma com planetários costumam ser criativos e muito interessantes, havendo uma boa interação entre o espectador e o programa, e este projeto não foge desta ideia, além de demonstrar o imenso esforço da equipe e servir bem para a sua finalidade, porém, ele peca ao ser projetado para retratar apenas galáxias, impedindo a exploração das mais variadas possibilidades que o universo apresenta (planetas, nebulosas, estrelas, etc). Utiliza o projetor e a maquina rotatória como saída (mudando de cor/velocidade conforme o usuário configura os mesmos e alterando sua forma caso este toque na fumaça), servindo para exibir a galáxia, as entradas seriam o computador e celulares, usados para armazenar o código e configurar certos aspectos da mesma.
 
- * **Pesquisado por:**
+ **Pesquisado por:**
 Anderson Bendo Domingues
 
  * **Ref1: **
@@ -44,7 +44,7 @@ Video: https://vimeo.com/330273294
  Como Já citado, há sensores de distância que mapeiam a altura da nave física e passam essa informação para o jogo, esse controle por sensores parecem pelo video serem bem sensíveis a mudança de posição da nave, mais em geral a imersão da idea do jogo não se perde.
  Poderia ser posto um ou mais botões na nave física, que enviaram sinais para a nave atirar ou executar um turbo que simularia uma dobra espacial, ou efetuar outra função.
 
-** * Ref2:**
+ * **Ref2:**
 
 **INSIDE THE MACHINE**
 https://itp.nyu.edu/shows/spring2016/wall/
