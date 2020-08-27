@@ -14,4 +14,4 @@
 Exemplo:
 
 
-1. Fulano. [endereço itch.io](), [IG](), [twitch.tv](), [outros]()
+1. Fulano. [endereço itch.io](http://wwww.endereco.com), [IG](), [twitch.tv](), [outros]()
