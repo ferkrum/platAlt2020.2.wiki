@@ -1,6 +1,6 @@
 ## Colegas da turma platAlt2020.2:
 
-1. Ânderson Bendo Domingues. 
+1. Ânderson Bendo Domingues. teste de alteração.
 2. Anthony da Rosa de Oliveira
 3. Bruna Beatriz Ermel da Silva
 4. Guilherme Sant'Ana Brandão
