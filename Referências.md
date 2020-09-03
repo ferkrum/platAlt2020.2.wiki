@@ -5,7 +5,7 @@
 * <a href="#igor">Igor</a>
 * <a href="#anderson">Anderson</a>
 * <a href="#anthony">Anthony</a>
-
+* <a href="#neviden">Neviden</a>
 
 <hr>
 _<modelo>_
@@ -62,3 +62,16 @@ _</modelo>_
   * Ref2: Wind, [URL do projeto](https://itp.nyu.edu/shows/winter2016/wind/).
     * Descrição: Uma demonstração de interação entre ambiente físico e virtual a partir de vento.
     * Análise crítica: A interação entre os dois meios serve como abstração do "vento" do meio físico pro "vento" no meio virtual, e embora simples, demonstra um uso criativo da relação de controlar uma ação em uma tela, e pode servir como inspiração para outros projetos que brinquem com a relação de um controlador causando uma ação equivalente num mundo virtual.
+
+
+
+
+### <a name="neviden">Bruna Ermel</a>
+
+* **Ref1:** Sama Dance, [Projeto](https://wp.nyu.edu/zohreh/2017/11/29/final-project/)
+     * Descrição: O projeto apresenta uma "boneca" dançando a partir da captação sonora da leitura de poemas.
+     * Análise crítica: Utiliza-se de um microfone para captar o poema, conectado a um notebook onde o código é gerado, este último conectado ao arduino, que é o responsável pela movimentação das bonecas. A interface pede que o jogador inicie o projeto, se aproxime do microfone e leia o poema em voz alta. Possui uma ideia muito interessante e bem original. Achei como ponto negativo que o projeto apenas reage a um único poema, como sugestão imagino que ao captar a fala do jogador houvessem movimentos de dança para cada letra do alfabeto, assim reconhecendo a última letra a cada palavra (ou intervalos de palavras) para executar o movimento referente a letra, criando uma dança única para cada poema. Entradas através da captação do microfone, e saída a partir da caixa através da "dança" das personagens conforme o decorrer do poema.
+
+* **Ref2:** Quadropus, [Projeto](https://www.topherblair.com)
+     * Descrição: Uma animação interativa.
+     * Análise crítica: Há um monitor que reproduz a animação, e controles externos (patas) do personagem, que devem ser apertados na ordem correta para que a interação com a animação seja realizada, ao sair da "caverna" em que está preso, o personagem pula para outra tela, dando continuidade a animação e surpreendendo o usuário. Achei um projeto extremamente interessante, pois adoro animação, acho q um final mais interessante seria um agradecimento do personagem na segunda tela, ou dar continuidade como num jogo com o personagem enfrentando o demônio que o aprisionou. Como entradas temos os controles/patas do personagem e como saída temos as animações que ocorrem de acordo com a ordem pressionada dos controles.
