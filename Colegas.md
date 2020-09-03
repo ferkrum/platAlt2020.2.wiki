@@ -1,7 +1,7 @@
 ## Colegas da turma platAlt2020.2:
 
 1. Ânderson Bendo Domingues. teste de alteração.
-2. Anthony da Rosa de Oliveira
+2. Anthony da Rosa de Oliveira [Itch.io](https://anthonyoliv.itch.io/)
 3. Bruna Beatriz Ermel da Silva
 4. Guilherme Sant'Ana Brandão
 5. Henrique Souza de Lima. [Itch.io](https://hique.itch.io/), [Twitter](https://twitter.com/HIqueLindo)
