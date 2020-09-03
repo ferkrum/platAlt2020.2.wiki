@@ -2,8 +2,11 @@
 
 ## Pesquisado por:
 <a href="#henrique">Henrique</a>
+<a href="#igor">Igor</a>
+<a href="#anderson">Anderson</a>
 
 
+<hr>
 _<modelo>_
 * Nome. 
   * Ref1: Nome do projeto, URL do Projeto.
@@ -39,11 +42,8 @@ _</modelo>_
 ### <a name="anderson">Anderson Bendo Domingues</a>
 
  * **Ref1:**
-
 **Into the Darkness**
-
 https://itp.nyu.edu/shows/winter2017/into-the-darkness/
-
  * **Descrição :**
 O jogador controlar uma nave espacial na tela com uma nave física no mundo real. A nave física apresenta um sensor de distância para detectar a altitude da nave espacial e mapeá-la no programa three.js.
 Video: https://vimeo.com/330273294
