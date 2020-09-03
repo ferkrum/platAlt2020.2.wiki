@@ -1,9 +1,9 @@
 
 
 ## Pesquisado por:
-<a href="#henrique">Henrique</a>
-<a href="#igor">Igor</a>
-<a href="#anderson">Anderson</a>
+* <a href="#henrique">Henrique</a>
+* <a href="#igor">Igor</a>
+* <a href="#anderson">Anderson</a>
 
 
 <hr>
