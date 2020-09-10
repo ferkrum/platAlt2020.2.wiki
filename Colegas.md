@@ -1,4 +1,4 @@
-## Colegas da turma platAlt2020.2:
+
 
 1. Ânderson Bendo Domingues.[Itch.io](https://andi-bd.itch.io/)
 2. Anthony da Rosa de Oliveira [Itch.io](https://anthonyoliv.itch.io/)
