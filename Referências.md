@@ -2,6 +2,7 @@
 ## <a name="indice">Pesquisado por:</a>
 * <a href="#anderson">Anderson</a>
 * <a href="#anthony">Anthony</a>
+* <a href="#lauro">Lauro</a>
 * <a href="#neviden">Bruna (@Neviden)</a>
 * <a href="#henrique">Henrique</a>
 * <a href="#igor">Igor</a>
@@ -68,7 +69,18 @@
 <a href="#indice">(volta)</a>
 <hr>
 
+### <a name="lauro">Lauro Castro Gonçalves</a>
 
+* **Ref1:** iBrush, [Projeto](https://itp.nyu.edu/shows/spring2019/ibrush/)
+     * Descrição: Um aplicativo para desenhar utilizando o iphone e realidade aumentada.
+     * Análise crítica: Utiliza-se movimentos para criar linhas no espaço definido pela RA. É um aplicativo para iphone de cunho artístico, que leva a arte de desenhar para a terceira dimensão. Não muito do projeto foi revelado ou descrito, apenas pode ser interpretado pelo conceito. Suas entradas são o movimento do usuário e as saídas são reproduzidas pelo giroscópio do iphone. Poderia ser um aplicativo bem interessante se tivesse várias funções, ferramentas e um espaço dedicado para os usuários publicarem suas artes. 
+
+* **Ref2:** Open Kinetics, [Projeto](https://itp.nyu.edu/shows/spring2018/open-kinetics-move-play-lean/)
+     * Descrição: Um kit de desenvolvimento de um controlador à base de movimentos, voltado para massas, com intenção didática.
+     * Análise crítica: Uma série de peças e instruções para que estudantes tenham contato com eletrônica e programação, onde eles aprendem a montar o próprio controle e utilizam ele em certos aplicativos. Deve utilizar um acelerômetro para captar os movimentos, que são traduzidos em diversas ações dentro dos jogos. 
+
+<a href="#indice">(volta)</a>
+<hr>
 
 
 
