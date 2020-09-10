@@ -1,12 +1,11 @@
 
-
 ## <a name="indice">Pesquisado por:</a>
 * <a href="#anderson">Anderson</a>
 * <a href="#anthony">Anthony</a>
 * <a href="#neviden">Bruna (@Neviden)</a>
 * <a href="#henrique">Henrique</a>
 * <a href="#igor">Igor</a>
-
+<hr>
 
 ### <a name="anderson">Anderson Bendo Domingues</a>
 
