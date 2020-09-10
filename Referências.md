@@ -1,6 +1,6 @@
 
 
-## Pesquisado por:
+## <a name="indice">Pesquisado por:</a>
 * <a href="#henrique">Henrique</a>
 * <a href="#igor">Igor</a>
 * <a href="#anderson">Anderson</a>
@@ -8,16 +8,6 @@
 * <a href="#neviden">Neviden</a>
 
 <hr>
-_<modelo>_
-* Nome. 
-  * Ref1: Nome do projeto, URL do Projeto.
-    * Descrição (breve): usa      
-    * Análise crítica: O que você faria diferente? O que poderia ser feito para aprimorá-lo? Quais os pontos negativos e positivos do projeto? Quais são as "entradas"? E as saídas (como o jogo/ação reage aos estímulos do usuário)?
-  * Ref2: Nome do projeto, URL do Projeto.
-    * Descrição (breve):
-_</modelo>_
-
-
 
 ### <a name="henrique">Henrique</a>. 
   * Ref1: Revenge of Left Shark, [URL do Projeto](https://itp.nyu.edu/shows/spring2018/revenge-of-left-shark/).
@@ -26,8 +16,8 @@ _</modelo>_
   * Ref2: Painting Mirror, [URL do projeto](https://itp.nyu.edu/shows/spring2018/painting-mirror/).
     * Descrição: Com o uso de duas cameras a ideia do aplicativo é retratar múltiplas versões da pessoa e o jogador deverá tentar se montar. A ideia por traz é trazer uma reflexão sobre quem somos e se somos mais de uma versão de nós mesmos.
 
-
-
+<a href="#indice">(volta)</a>
+<hr>
 
 ### <a name="igor">Igor Gilberto Soares</a>. 
   * Ref1: MVW Music and Visual Workstation, https://itp.nyu.edu/shows/winter2015/m-v-w-music-and-visual-workstation/.
@@ -37,7 +27,8 @@ _</modelo>_
     * Descrição (breve): Uma galáxia 3d interativa que tem como objetivo inspirar o usuário e mantê-lo “brincando” com a mesma, sendo ela projetada e mapeada em fog      
     * Análise crítica: O que você faria diferente? O que poderia ser feito para aprimorá-lo? Quais os pontos negativos e positivos do projeto? Quais são as "entradas"? E as saídas (como o jogo/ação reage aos estímulos do usuário)? Geralmente projetos que sejam semelhantes de alguma forma com planetários costumam ser criativos e muito interessantes, havendo uma boa interação entre o espectador e o programa, e este projeto não foge desta ideia, além de demonstrar o imenso esforço da equipe e servir bem para a sua finalidade, porém, ele peca ao ser projetado para retratar apenas galáxias, impedindo a exploração das mais variadas possibilidades que o universo apresenta (planetas, nebulosas, estrelas, etc). Utiliza o projetor e a maquina rotatória como saída (mudando de cor/velocidade conforme o usuário configura os mesmos e alterando sua forma caso este toque na fumaça), servindo para exibir a galáxia, as entradas seriam o computador e celulares, usados para armazenar o código e configurar certos aspectos da mesma.
 
-
+<a href="#indice">(volta)</a>
+<hr>
 
 
 ### <a name="anderson">Anderson Bendo Domingues</a>
@@ -51,7 +42,8 @@ _</modelo>_
     * Descrição : É uma instalação experimental interativa, As pessoas podem ver uma projeção do corpo em tempo real e usar as mãos para brincar com motores e luzes. ela é feita para aumentar a interação com construções físicas e animadas. Video: http://wangxinyao-design.com/inside-the-machine.html
     * Análise crítica : O projeto foi desenvolvido com Processing, Arduino e Kinect, A interação com as máquinas em volta parece ser fluidas e as ações intuitivas, poderia ser feita uma máquina de rube goldberg com mais interações com o usuário.
 
-
+<a href="#indice">(volta)</a>
+<hr>
 
 
 ### <a name="anthony">Anthony da Rosa de Oliveira</a>
@@ -63,7 +55,8 @@ _</modelo>_
     * Descrição: Uma demonstração de interação entre ambiente físico e virtual a partir de vento.
     * Análise crítica: A interação entre os dois meios serve como abstração do "vento" do meio físico pro "vento" no meio virtual, e embora simples, demonstra um uso criativo da relação de controlar uma ação em uma tela, e pode servir como inspiração para outros projetos que brinquem com a relação de um controlador causando uma ação equivalente num mundo virtual.
 
-
+<a href="#indice">(volta)</a>
+<hr>
 
 
 ### <a name="neviden">Bruna Ermel</a>
