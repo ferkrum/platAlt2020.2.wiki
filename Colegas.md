@@ -11,7 +11,5 @@
 
 
 
-Exemplo:
-
-
+_Modelo para adicionar:_
 1. Fulano. [itch.io](http://wwww.endereco.com), [IG](), [twitch.tv](), [outros]()
