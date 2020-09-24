@@ -6,7 +6,13 @@ Essa página visa organizarmos o histórico de pesquisa de cada grupo ao longo d
 
 
 ## Projetos
-Acesse e contribua à nossa lista de [[Projetos]]!
+
+## Lista de Projetos:
+* [[Grupo 1:]] | Concept Doc.
+* [[Grupo 2:]] | Concept Doc.
+* [[Grupo 3:]] | Concept Doc.
+* [[Grupo 4:]] | Concept Doc.
+
 
 
 
