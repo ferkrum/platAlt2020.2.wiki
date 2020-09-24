@@ -1,7 +1,5 @@
 Componentes do Grupo: 
 
-Título do projeto:
-
-
-Link p/ Concept Doc:
+* Título do projeto:
+* Link p/ Concept Doc:
 
