@@ -8,10 +8,10 @@ Essa página visa organizarmos o histórico de pesquisa de cada grupo ao longo d
 ## Projetos
 
 ## Lista de Projetos:
-* [[Grupo 1]] | Concept Doc.
-* [[Grupo 2]] | Concept Doc.
-* [[Grupo 3]] | Concept Doc.
-* [[Grupo 4]] | Concept Doc.
+* [[Grupo 1]] | Concept Doc | Link de Vídeo da apresentação.
+* [[Grupo 2]] | Concept Doc | Link de Vídeo da apresentação.
+* [[Grupo 3]] | Concept Doc | Link de Vídeo da apresentação.
+* [[Grupo 4]] | Concept Doc | Link de Vídeo da apresentação.
 
 
 
