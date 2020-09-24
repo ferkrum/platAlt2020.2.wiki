@@ -5,7 +5,12 @@ Essa página visa organizarmos o histórico de pesquisa de cada grupo ao longo d
 *_Cada grupo é responsável pela sua própria documentação e pelo funcionamento correto dos links para seus documentos e vídeos._ 
 
 
-## Outros
+## Projetos
+Acesse e contribua à nossa lista de [[Projetos]]!
+
+
+
+## Referências
 Acesse e contribua à nossa lista de [[referências]]!
 
 
