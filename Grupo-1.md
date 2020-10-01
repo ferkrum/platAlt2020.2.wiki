@@ -1,5 +1,6 @@
 Componentes do Grupo: 
 
-* Título do projeto:
-* Link p/ Concept Doc:
+* Concept Doc: https://drive.google.com/file/d/1wNfIqtVrf3BDNPUVZnkYUmlkC-CM3Q__/view?usp=sharing
+
+* Vídeo link: https://youtu.be/EUb-tyUWFV0
 
