@@ -2,7 +2,7 @@ Fire Jungle Escape
 
 Componentes do Grupo: 
 
-Anderson Bendo Domingues
+Anderson Bendo Domingues \n
 Anthony da Rosa de Oliveira
 
 * [Concept Doc](https://docs.google.com/document/d/1wERMKO8cZRB0jXZ1vh7orzqsyQSpc9O5PbwW9rx77AY/edit?usp=sharing)
