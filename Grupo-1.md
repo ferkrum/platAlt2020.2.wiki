@@ -1,10 +1,13 @@
+Fire Jungle Escape
+
 Componentes do Grupo: 
+
+Anderson Bendo Domingues
+Anthony da Rosa de Oliveira
 
 * Concept Doc: https://drive.google.com/file/d/1wNfIqtVrf3BDNPUVZnkYUmlkC-CM3Q__/view?usp=sharing
 
-* Vídeo link: https://youtu.be/EUb-tyUWFV0
-
-
+* Vídeo Concept Doc e Integração Unity + Arduino link: https://youtu.be/EUb-tyUWFV0
 
 (exemplo)
 S10: 
