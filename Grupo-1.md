@@ -4,3 +4,11 @@ Componentes do Grupo:
 
 * Vídeo link: https://youtu.be/EUb-tyUWFV0
 
+
+
+(exemplo)
+S10: 
+- teste das mecânicas básicas do game.
+- montando o alt.ctrl (detalhe)
+
+
