@@ -5,7 +5,7 @@ Componentes do Grupo:
 Anderson Bendo Domingues
 Anthony da Rosa de Oliveira
 
-* Concept Doc: https://drive.google.com/file/d/1wNfIqtVrf3BDNPUVZnkYUmlkC-CM3Q__/view?usp=sharing
+* [Concept Doc] (https://docs.google.com/document/d/1wERMKO8cZRB0jXZ1vh7orzqsyQSpc9O5PbwW9rx77AY/edit?usp=sharing)
 
 * Vídeo Concept Doc e Integração Unity + Arduino link: https://youtu.be/EUb-tyUWFV0
 
