@@ -2,11 +2,13 @@
 
 Fuja de Pantanal em chamas e devastado. O jogador estará na pele de um animal tentando fugir das chamas e de todo o caos que ocorre no meio do pantanal em um Endless Runner de arrepiar, desviando de obstáculos em chamas e de outros animais tão apavorados e frenéticos quanto o player.
 
+***
 
 ## Componentes do Grupo: 
 
  Anderson Bendo Domingues <br>
  Anthony da Rosa de Oliveira
+***
 
 ## Documentos:
 
@@ -14,6 +16,7 @@ Fuja de Pantanal em chamas e devastado. O jogador estará na pele de um animal t
 
 * [Vídeo Concept Doc e Integração Unity + Arduino link](https://youtu.be/EUb-tyUWFV0)
 
+***
 
 ## Histórico de desenvolvimento: 
 
@@ -22,6 +25,7 @@ S10:
 - teste das mecânicas básicas do game.
 - montando o alt.ctrl (detalhe)
 
+***
 
 Referência: [Into Darkness](https://vimeo.com/330273294)
 
