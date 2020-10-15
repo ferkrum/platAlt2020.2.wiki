@@ -27,3 +27,12 @@ Vídeo link: https://drive.google.com/file/d/1_x14GpD-vzQbIJp0eDFhXW3nleyaNs7w/v
 Arduino + Unity: https://drive.google.com/file/d/1jdvWbkB-ntsIj1G74pu24s-sdp_P_5VD/view?usp=sharing
 
 Apresentação ppt: https://drive.google.com/file/d/1el58f5cuTqj4o_oIk3jIVEdnqdCgP512/view?usp=sharing
+
+***
+
+## Histórico de Desenvolvimento:
+* semana 1
+* semana 2
+* semana 3
+* semana 4
+* semana 5
