@@ -1,9 +1,9 @@
-##Conceito:
+## Conceito:
 Um jogo em que você deve andar pelo mapa, resolvendo problemas no caminho a fim de chegar ao seu destino, antes que o fogo o atinja. O jogador controla as funções do jogo usando uma garrafa d'água.
 
 ***
 
-##Materiais necessários: 
+## Materiais necessários: 
 * Arduino
 * Fios e resistores
 * Entradas analógicas (botões e/ou potenciômetro)
