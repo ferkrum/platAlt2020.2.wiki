@@ -11,7 +11,7 @@ Essa página visa organizarmos o histórico de pesquisa de cada grupo ao longo d
 * [[Grupo 1]] | **Fire Jungle Escape** | [Concept Doc](https://docs.google.com/document/d/1wERMKO8cZRB0jXZ1vh7orzqsyQSpc9O5PbwW9rx77AY/edit?usp=sharing) | Link de Vídeo da apresentação.
 * [[Grupo 2]] | **A Bottle of Solutions** | [Concept Doc](https://drive.google.com/file/d/1dzxu5Lly_aNtqKcowpvyf7iXjwANUW0m/view) | [Link de Vídeo da apresentação](https://drive.google.com/file/d/1_x14GpD-vzQbIJp0eDFhXW3nleyaNs7w/view)
 * [[Grupo 3]] | **Plunger Escape** | Concept Doc | Link de Vídeo da apresentação.
-* [[Grupo 4]] | **Fruit for Monkey** | [Concept Doc](https://drive.google.com/file/d/1dZeMm2bdM63GkvqVUq9uBurm-T66efgb/view?usp=sharing) | [Apresentação em PPT](https://drive.google.com/file/d/1XHP5EJfCia71JBleEtd9xSFeOUT9vvsD/view?usp=sharing)
+* [[Grupo 4]] | **Fruit for Monkey** | [Concept Doc](https://drive.google.com/file/d/1dZeMm2bdM63GkvqVUq9uBurm-T66efgb/view?usp=sharing) | [Link de Vídeo da apresentação](https://www.youtube.com/watch?v=QyXCR6lOqqE)
 
 
 
