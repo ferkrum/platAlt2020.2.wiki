@@ -16,12 +16,12 @@ Lauro Castro Gonçalves
 
 ## Histórico de desenvolvimento: 
 
-S06: 
-- brainstorming
-S07: 
-- criação concept doc
-S09: 
-- Apresentação grau A
+S06: <br>
+- brainstorming <br>
+S07: <br>
+- criação concept doc <br>
+S09: <br>
+- Apresentação grau A <br> 
 
 Referência: [Super Monkey Ball](https://www.youtube.com/watch?v=Uvt_d9LemKM)
 
