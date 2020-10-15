@@ -18,8 +18,8 @@ Pedro Nardi
 
 ## Histórico de desenvolvimento: 
 
-(exemplo)
-S10: 
+
+S1: 
 - teste das mecânicas básicas do game.
 - montando o alt.ctrl (detalhe)
 
