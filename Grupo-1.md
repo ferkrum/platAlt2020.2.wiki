@@ -1,15 +1,21 @@
 # Fire Jungle Escape
 
-Componentes do Grupo: 
+Fuja de Pantanal em chamas e devastado. O jogador estará na pele de um animal tentando fugir das chamas e de todo o caos que ocorre no meio do pantanal em um Endless Runner de arrepiar, desviando de obstáculos em chamas e de outros animais tão apavorados e frenéticos quanto o player.
+
+
+## Componentes do Grupo: 
 
  Anderson Bendo Domingues <br>
  Anthony da Rosa de Oliveira
 
-Documentos:
+## Documentos:
 
 * [Concept Doc](https://docs.google.com/document/d/1wERMKO8cZRB0jXZ1vh7orzqsyQSpc9O5PbwW9rx77AY/edit?usp=sharing)
 
 * [Vídeo Concept Doc e Integração Unity + Arduino link](https://youtu.be/EUb-tyUWFV0)
+
+
+## Histórico de desenvolvimento: 
 
 (exemplo)
 S10: 
