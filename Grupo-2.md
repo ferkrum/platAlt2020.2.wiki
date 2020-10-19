@@ -31,10 +31,8 @@ Apresentação ppt: https://drive.google.com/file/d/1el58f5cuTqj4o_oIk3jIVEdnqdC
 ***
 
 ## Histórico de Desenvolvimento:
-* semana 1:
-Criação do design doc, criação de protótipo de controle no Tinkercad, criação de protótipo na Unity não integrado com Arduino 
-
-* semana 2
-* semana 3
-* semana 4
-* semana 5
+* semana 1: Criação do design doc, criação de protótipo de controle no Tinkercad, criação de protótipo na Unity não integrado com Arduino 
+* semana 2: Desenvolvimento de protótipo no Tinkercad, desenvolvimento de protótipo na Unity não integrado com Arduino, compra/encomenda das peças
+* semana 3: Desenvolvimento e integração de protótipo na Unity e testes, desenvolvimento da arte
+* semana 4: Desenvolvimento e integração de protótipo na Unity e testes, desenvolvimento da arte e sons
+* semana 5: Desenvolvimento e integração de protótipo na Unity e testes
