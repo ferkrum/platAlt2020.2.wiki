@@ -25,6 +25,19 @@ S10:
 - teste das mecânicas básicas do game.
 - montando o alt.ctrl (detalhe)
 
+
+S11:
+
+
+S12: Entrega do Desgign doc e xxxxxxxxx.
+
+
+S13:
+
+
+
+
+
 ***
 
 Referência: [Into Darkness](https://vimeo.com/330273294)
