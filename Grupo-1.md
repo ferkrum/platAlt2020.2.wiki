@@ -16,6 +16,8 @@ Fuja de Pantanal em chamas e devastado. O jogador estará na pele de um animal t
 
 * [Vídeo Concept Doc e Integração Unity + Arduino link](https://youtu.be/EUb-tyUWFV0)
 
+* [Design Doc](https://docs.google.com/document/d/1xcjtVF473SxVxm93Y7v4IgSvgPl1g4xE6xKjdQwkh88/edit?usp=sharing)
+
 ***
 
 ## Histórico de desenvolvimento: 
