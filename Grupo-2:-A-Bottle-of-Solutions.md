@@ -15,6 +15,11 @@ Um jogo em que você deve andar pelo mapa, resolvendo problemas no caminho a fim
 * Fios e resistores
 * Entradas analógicas (botões e/ou potenciômetro)
 * Protoboard
+
+***
+
+##Design Doc
+* Link: https://drive.google.com/file/d/1WTGa33K82tr5k6ZUlwnxQ_9_Ut3MgnoT/view?usp=sharing
 * Sensor de inclinação
 * Fonte de energia (USB/bateria)
 * Garrafa
