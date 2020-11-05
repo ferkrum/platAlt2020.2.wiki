@@ -15,11 +15,6 @@ Um jogo em que você deve andar pelo mapa, resolvendo problemas no caminho a fim
 * Fios e resistores
 * Entradas analógicas (botões e/ou potenciômetro)
 * Protoboard
-
-***
-
-##Design Doc
-* Link: https://drive.google.com/file/d/1WTGa33K82tr5k6ZUlwnxQ_9_Ut3MgnoT/view?usp=sharing
 * Sensor de inclinação
 * Fonte de energia (USB/bateria)
 * Garrafa
@@ -43,3 +38,8 @@ Apresentação ppt: https://drive.google.com/file/d/1el58f5cuTqj4o_oIk3jIVEdnqdC
 * semana 3: Desenvolvimento e integração de protótipo na Unity e testes, desenvolvimento da arte
 * semana 4: Desenvolvimento e integração de protótipo na Unity e testes, desenvolvimento da arte e sons
 * semana 5: Desenvolvimento e integração de protótipo na Unity e testes
+
+***
+
+##Design Doc
+* Link: https://drive.google.com/file/d/1WTGa33K82tr5k6ZUlwnxQ_9_Ut3MgnoT/view?usp=sharing
