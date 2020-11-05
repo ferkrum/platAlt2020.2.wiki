@@ -20,8 +20,16 @@ Pedro Nardi
 
 
 S1: 
-- teste das mecânicas básicas do game.
+- Teste das mecânicas básicas do game.
 - montando o alt.ctrl (detalhe)
+S2: 
+-  Criação do design doc
+S3: 
+-  Correção de bugs
+- Aperfeiçoamento dos controles
+S4: 
+-  Criação dos mapas
+
 
 
 Referência: [Into Darkness](https://vimeo.com/330273294)
