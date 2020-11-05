@@ -21,12 +21,12 @@ Pedro Nardi
 
 S1: 
 - Teste das mecânicas básicas do game.
-- montando o alt.ctrl (detalhe)
+- montando o alt.ctrl (detalhe)<br>
 S2: 
--  Criação do design doc
+-  Criação do design doc<br>
 S3: 
 -  Correção de bugs
-- Aperfeiçoamento dos controles
+- Aperfeiçoamento dos controles<br>
 S4: 
 -  Criação dos mapas
 
