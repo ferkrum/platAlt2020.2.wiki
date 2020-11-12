@@ -28,7 +28,9 @@ S3:
 -  Correção de bugs
 - Aperfeiçoamento dos controles<br>
 S4: 
--  Criação dos mapas
+-  Criação dos mapas<br>
+S5:
+Novos níveis e lógica da seleção dos níveis
 
 
 
