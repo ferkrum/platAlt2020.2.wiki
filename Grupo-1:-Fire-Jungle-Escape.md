@@ -3,6 +3,8 @@
 Fuja de Pantanal em chamas e devastado. O jogador estará na pele de um animal tentando fugir das chamas e de todo o caos que ocorre no meio do pantanal em um Endless Runner de arrepiar, desviando de obstáculos em chamas e de outros animais tão apavorados e frenéticos quanto o player.
 
 ***
+[Itch.io](https://andi-bd.itch.io/fire-jungle-escape)
+***
 
 ## Componentes do Grupo: 
 
