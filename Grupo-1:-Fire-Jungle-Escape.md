@@ -33,14 +33,17 @@ S10:
 
 S11:
 
+S12: Entrega do Desgign doc.
 
-S12: Entrega do Desgign doc e xxxxxxxxx.
+S13: Criação da base do projeto, e começo do designer.
 
+S14: Programando movimentos do player por sensor, criação de obstáculos e cenário.  
 
-S13:
+S15: Testes gerais no projeto.
 
+S16:  Criação do objeto que será usado como controle, e revisão geral.
 
-
+s17: Entrega do projeto.
 
 
 ***
