@@ -25,14 +25,6 @@ Pojeto no [Itch.io](https://andi-bd.itch.io/fire-jungle-escape)
 
 ## Histórico de desenvolvimento: 
 
-(exemplo)
-S10: 
-- teste das mecânicas básicas do game.
-- montando o alt.ctrl (detalhe)
-
-
-S11:
-
 S12: Entrega do Desgign doc.
 
 S13: Criação da base do projeto, e começo do designer.
