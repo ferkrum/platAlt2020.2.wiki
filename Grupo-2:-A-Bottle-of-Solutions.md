@@ -43,3 +43,18 @@ Apresentação ppt: https://drive.google.com/file/d/1el58f5cuTqj4o_oIk3jIVEdnqdC
 
 ## Design Doc:
 Link: https://drive.google.com/file/d/1WTGa33K82tr5k6ZUlwnxQ_9_Ut3MgnoT/view?usp=sharing
+
+***
+
+## Vídeo:
+Link:
+
+***
+
+## Doc alt cntrl
+Link:
+
+***
+
+## Itch.IO
+Link:
