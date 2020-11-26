@@ -30,7 +30,13 @@ S3:
 S4: 
 -  Criação dos mapas.<br>
 S5:
-- Novos níveis e lógica da seleção dos níveis.
+- Novos níveis e lógica da seleção dos níveis.<br>
+S6:
+- Ajustes nas mecânicas do jogo e interação com arduino.<br>
+S7:
+- Criação do controle.<br>
+S8:
+- Testes Finais.<br>
 
 
 
