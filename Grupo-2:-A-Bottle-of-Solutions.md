@@ -4,9 +4,9 @@
 Um jogo em que você deve andar pelo mapa, resolvendo problemas no caminho a fim de chegar ao seu destino, antes que o fogo o atinja. O jogador controla as funções do jogo usando uma garrafa d'água.
 
 ***
-## Componentes:
-* Bruna Ermel
-* Igor Gilberto Soares
+## Membros:
+* Bruna Ermel- arte e eletrônica
+* Igor Gilberto Soares- programador e editor
 
 ***
 
@@ -32,7 +32,7 @@ Vídeo link: https://youtu.be/WEGAh10f9ko
 
 Itch.IO: https://igorgilbertosoares.itch.io/a-bottle-of-solutions senha: boat
 
-Circuito Tinkercad: https://drive.google.com/file/d/1m1LAFC_Y-SM9v_4NGqLxqd2OUmrMqyL_/view?usp=sharing
+Circuito Tinkercad: https://drive.google.com/file/d/1ukPLuPqURoH9NP5MQxtFaRWVEH_jeoLi/view?usp=sharing
 
 ***
 
