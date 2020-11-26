@@ -32,6 +32,8 @@ Vídeo link:
 
 Itch.IO: https://igorgilbertosoares.itch.io/a-bottle-of-solutions senha: boat
 
+Circuito Tinkercad: https://drive.google.com/file/d/1m1LAFC_Y-SM9v_4NGqLxqd2OUmrMqyL_/view?usp=sharing
+
 ***
 
 ## Histórico de Desenvolvimento:
