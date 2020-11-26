@@ -36,7 +36,7 @@ S6:
 S7:
 - Criação do controle.<br>
 S8:
-- Testes Finais.<br>
+- Testes Finais e entrega final.<br>
 
 
 
