@@ -34,6 +34,10 @@ Itch.IO: https://igorgilbertosoares.itch.io/a-bottle-of-solutions senha: boat
 
 Circuito Tinkercad: https://drive.google.com/file/d/1ukPLuPqURoH9NP5MQxtFaRWVEH_jeoLi/view?usp=sharing
 
+Gameplay: https://drive.google.com/file/d/1fKyn2b2ylhzIfyM19pvZf0BtR_hqxXvu/view?usp=sharing
+
+Vídeo componente: https://drive.google.com/file/d/1ZqcNk1qOhAtMluiMOXDX4KzzwnFAa16X/view?usp=sharing
+
 ***
 
 ## Histórico de Desenvolvimento:
