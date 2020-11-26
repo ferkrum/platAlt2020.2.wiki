@@ -15,6 +15,9 @@ Pedro Nardi
 * [Vídeo Concept Doc link](https://www.youtube.com/watch?v=MzDEupWQKGI&ab_channel=Autonarch)
 * [Vídeo Integração Unity + Arduino link](https://youtu.be/MzDEupWQKGI)
 * [Página no Itch.io link](https://autonarch.itch.io/plunger-escape)
+* [Gameplay final + Controle Arduino](https://autonarch.itch.io/plunger-escape)
+
+
 
 
 ## Histórico de desenvolvimento: 
