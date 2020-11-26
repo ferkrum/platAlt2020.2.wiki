@@ -28,7 +28,7 @@ Doc ALT CNTRl GDC ENG: https://drive.google.com/file/d/1cHR8-F_W31Hri4Zm_jgiGY0t
 
 Doc ALT CNTRL GDC PTBR: https://drive.google.com/file/d/1lPGZiScS6YdYzYKr09UzkvoK90ikLGh3/view?usp=sharing
 
-Vídeo link:
+Vídeo link: https://youtu.be/WEGAh10f9ko
 
 Itch.IO: https://igorgilbertosoares.itch.io/a-bottle-of-solutions senha: boat
 
