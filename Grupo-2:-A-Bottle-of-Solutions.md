@@ -20,9 +20,6 @@ Um jogo em que você deve andar pelo mapa, resolvendo problemas no caminho a fim
 ***
 
 ## Links:
-Concept Doc: https://drive.google.com/file/d/1dzxu5Lly_aNtqKcowpvyf7iXjwANUW0m/view?usp=sharing
-
-Design Doc: https://drive.google.com/file/d/1WTGa33K82tr5k6ZUlwnxQ_9_Ut3MgnoT/view?usp=sharing
 
 Doc ALT CNTRl GDC ENG: https://drive.google.com/file/d/1cHR8-F_W31Hri4Zm_jgiGY0tGF20FdUB/view?usp=sharing
 
