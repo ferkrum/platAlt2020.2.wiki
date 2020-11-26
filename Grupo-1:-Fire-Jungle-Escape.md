@@ -21,6 +21,8 @@ Pojeto no [Itch.io](https://andi-bd.itch.io/fire-jungle-escape),  [Github](https
 
 * [Integração Unity com Arduino no projeto, Esquemático e Componentes](https://docs.google.com/document/d/1fwulwk3T8wiC37Rn0sMGR9t3vZRW-K8hL0gAtsC0mO0/edit?usp=sharing)
 
+* [Youtube](https://www.youtube.com/watch?v=SL0F4NQPpQk)
+
 ***
 
 ## Histórico de desenvolvimento: 
