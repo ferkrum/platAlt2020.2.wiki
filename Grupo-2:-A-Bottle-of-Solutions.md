@@ -24,11 +24,13 @@ Concept Doc: https://drive.google.com/file/d/1dzxu5Lly_aNtqKcowpvyf7iXjwANUW0m/v
 
 Design Doc: https://drive.google.com/file/d/1WTGa33K82tr5k6ZUlwnxQ_9_Ut3MgnoT/view?usp=sharing
 
-Doc ALT CNTRl: 
+Doc ALT CNTRl GDC ENG: https://drive.google.com/file/d/1cHR8-F_W31Hri4Zm_jgiGY0tGF20FdUB/view?usp=sharing
+
+Doc ALT CNTRL GDC PTBR: https://drive.google.com/file/d/1lPGZiScS6YdYzYKr09UzkvoK90ikLGh3/view?usp=sharing
 
 Vídeo link:
 
-Itch.IO:
+Itch.IO: https://igorgilbertosoares.itch.io/a-bottle-of-solutions senha: boat
 
 ***
 
