@@ -12,6 +12,7 @@ Lauro Castro Gonçalves
 * [Concept Doc](https://drive.google.com/file/d/1dZeMm2bdM63GkvqVUq9uBurm-T66efgb/view?usp=sharing) <br>
 * [Apresentação em PPT](https://drive.google.com/file/d/1XHP5EJfCia71JBleEtd9xSFeOUT9vvsD/view?usp=sharing)<br>
 * [Vídeo Integração Unity + Arduino link](https://www.youtube.com/watch?v=QyXCR6lOqqE)<br>
+* [itch.io](https://mileswings.itch.io/ffm)<br>
 * [Git](https://github.com/HIqueRS/Plataformas_alternativas)
 
 
@@ -23,6 +24,18 @@ S07: <br>
 - criação concept doc <br>
 S09: <br>
 - Apresentação grau A <br> 
+S11: <br>
+-Desenvolvimento do Design Doc <br> 
+S12: <br>
+-Entrega do Design Doc <br> 
+-Implementação de movimentação básica <br> 
+S13: <br>
+-Busca de assets para desenvolvimento <br> 
+-Busca de dos componentes <br> 
+S16: <br>
+- Desenvolvimento do mapa <br> 
+S17: <br>
+- Finalização <br> 
 
 Referência: [Super Monkey Ball](https://www.youtube.com/watch?v=Uvt_d9LemKM)
 
