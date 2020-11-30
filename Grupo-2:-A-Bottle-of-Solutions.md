@@ -33,7 +33,9 @@ Circuito Tinkercad: https://drive.google.com/file/d/1ukPLuPqURoH9NP5MQxtFaRWVEH_
 
 Gameplay: https://drive.google.com/file/d/1fKyn2b2ylhzIfyM19pvZf0BtR_hqxXvu/view?usp=sharing
 
-Vídeo componente: https://drive.google.com/file/d/1ZqcNk1qOhAtMluiMOXDX4KzzwnFAa16X/view?usp=sharing
+Controlador-1: https://drive.google.com/file/d/1ZqcNk1qOhAtMluiMOXDX4KzzwnFAa16X/view?usp=sharing  
+
+Controlador-2: https://drive.google.com/file/d/1uWn6EEf1_S6jVYtdL8-F46Y7Y3FC7MPi/view?usp=sharing 
 
 ***
 
