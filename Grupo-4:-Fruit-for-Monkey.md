@@ -15,6 +15,7 @@ Lauro Castro Gonçalves
 * [itch.io](https://mileswings.itch.io/ffm)<br>
 * [Git](https://github.com/HIqueRS/Plataformas_alternativas)
 * [Imagens](https://drive.google.com/drive/folders/1MyNbwKK696NbVIPv_dcpTmOMVQCq3idN?usp=sharing)
+* [Video](https://youtu.be/l-pTU2qQpeE)
 
 
 ## Histórico de desenvolvimento: 
