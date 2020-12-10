@@ -16,6 +16,7 @@ Lauro Castro Gonçalves
 * [Git](https://github.com/HIqueRS/Plataformas_alternativas)
 * [Imagens](https://drive.google.com/drive/folders/1MyNbwKK696NbVIPv_dcpTmOMVQCq3idN?usp=sharing)
 * [Video](https://youtu.be/l-pTU2qQpeE)
+* [Video do controlador](https://www.youtube.com/watch?v=tiBbFwCgiJM)
 
 
 ## Histórico de desenvolvimento: 
