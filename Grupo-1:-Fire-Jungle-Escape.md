@@ -2,7 +2,7 @@
 
 Fuja de um Pantanal em chamas e devastado. O jogador estará na pele de um animal tentando fugir das chamas e de todo o caos que ocorre no meio do Pantanal em um Endless Runner de arrepiar, desviando de obstáculos em chamas e de outros animais tão apavorados e frenéticos quanto o player.
 
-Pojeto no [Itch.io](https://andi-bd.itch.io/fire-jungle-escape),  [Github](https://github.com/AndersonBD7/Fire-Jungle-Escape)
+Projeto no [Itch.io](https://andi-bd.itch.io/fire-jungle-escape),  [Github](https://github.com/AndersonBD7/Fire-Jungle-Escape)
 ***
 
 ## Componentes do Grupo: 
@@ -29,7 +29,7 @@ Pojeto no [Itch.io](https://andi-bd.itch.io/fire-jungle-escape),  [Github](https
 
 S12: Entrega do Desgign doc.
 
-S13: Criação da base do projeto, e começo do designer.
+S13: Criação da base do projeto, e começo do design.
 
 S14: Programando movimentos do player por sensor, criação de obstáculos e cenário.  
 
